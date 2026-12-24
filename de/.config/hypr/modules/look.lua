@@ -1,7 +1,7 @@
 hl.config({
   general = {
-    gaps_in          = 10,
-    gaps_out         = 15,
+    gaps_in          = 0,
+    gaps_out         = 0,
     border_size      = 1,
     resize_on_border = true,
     allow_tearing    = false,
@@ -19,7 +19,7 @@ hl.config({
   },
 
   decoration = {
-    rounding         = 16,
+    rounding         = 5,
     rounding_power   = 5,
 
     active_opacity   = 1.0,

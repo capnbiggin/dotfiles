@@ -13,15 +13,15 @@ PanelWindow {
     right: true
   }
   margins {
-    top: Theme.margin
-    left: Theme.margin
-    right: Theme.margin
+    top: 0 //Theme.margin
+    //left: Theme.margin
+    //right: Theme.margin
   }
 
-  implicitHeight: Theme.moduleHeight + Theme.shadowRoom
+  implicitHeight: Theme.moduleHeight + Theme.shadowRoom / 2
   exclusiveZone: implicitHeight
 
-  color: "transparent"
+  color: Theme.bg1 //"transparent"
 
   Row {
     anchors {
